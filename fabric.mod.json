@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "treeless_survival",
+  "version": "${version}",
+  "name": "Treeless Survival",
+  "description": "Generates a normal Overworld with no naturally generated trees.",
+  "authors": ["Treeless Survival"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.treelesssurvival.TreelessSurvival"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
